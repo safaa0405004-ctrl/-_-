@@ -1,0 +1,35 @@
+
+:root{
+  --bg:#0b1020; --bg2:#0f1530; --border:rgba(255,255,255,.16);
+  --grad:linear-gradient(135deg,#6a5acd 0%, #8a2be2 40%, #00c2ff 100%);
+}
+html,body{background:
+  radial-gradient(1200px 600px at 10% -10%, rgba(107,90,205,.25) 0%, transparent 70%),
+  radial-gradient(1000px 500px at 90% 10%, rgba(0,194,255,.18) 0%, transparent 70%),
+  var(--bg);
+  color:#e8ecf1;
+  font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+}
+a{color:#b3e5ff}
+.glass-nav{backdrop-filter: saturate(1.2) blur(10px); background:linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,0))!important}
+.navbar .nav-link, .navbar-brand{color:#e8ecf1!important}
+.btn-primary{background-image:var(--grad); border:0}
+.btn-outline-primary{border-color:#67d2ff; color:#cfefff}
+.btn-outline-primary:hover{background:#0e223a}
+.section-hero{position:relative; padding:90px 0; overflow:hidden;}
+.section-hero .hero-title{font-weight:800; background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+.section-hero .hero-sub{color:#b7c3d9}
+.fancy-shape,.fancy-shape::after{position:absolute; content:""; width:520px; height:520px; border-radius:50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.18), rgba(255,255,255,0) 60%); filter: blur(40px); opacity:.35;}
+.fancy-shape{top:-120px; left:-120px} .fancy-shape::after{right:-120px; bottom:-120px; left:auto; top:auto}
+.section-heading{display:flex; align-items:baseline; gap:18px}
+.section-heading .line{height:2px; background:linear-gradient(90deg, #67d2ff 0%, transparent 100%); flex:1}
+.card-product{background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); border:1px solid var(--border); border-radius:20px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,.35); transition:transform .25s ease, box-shadow .25s ease}
+.card-product:hover{ transform: translateY(-6px); box-shadow:0 14px 40px rgba(0,0,0,.55) }
+.card-product img{aspect-ratio:4/3; object-fit:cover}
+.card-product .price{font-weight:800; color:#b9fffd}
+.form-control,.form-select{background:#0e1938; border:1px solid #24375a; color:#e8ecf1}
+.form-control:focus,.form-select:focus{border-color:#6bd6ff; box-shadow:0 0 0 .15rem rgba(107,214,255,.15)}
+.list-group-item{background:transparent; color:#e8ecf1}
+hr{border-color:#2a3b62}
+@media (max-width:576px){ .section-hero{padding:70px 0} .display-5{font-size:2rem}}
